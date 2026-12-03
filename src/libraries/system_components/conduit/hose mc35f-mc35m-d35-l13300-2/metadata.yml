@@ -1,0 +1,37 @@
+attr:
+  class: conduit
+  name: hose mc35f-mc35m-d35-l13300-2
+  description: Mortar hose with a length of 13.3 meter. 
+
+dimensions:
+  length: 13535
+  volume: 13.022
+
+couplings:
+  inlets:
+    - name: concrete inlet
+      type: system 23.5 female mortar coupling
+      size: 35
+      connection: Hosetail
+  outlets:
+    - name: concrete outlet
+      type: system 23.5 male mortar coupling
+      size: 35
+      connection: Hosetail
+
+parts:
+  - name: mortar coupling inlet
+    type: system 23.5 female mortar coupling
+    size: 35
+    connection: Hosetail
+  - name: hose
+    type: mortar hose 35 with 2x nozzle 1.25" AG
+    manufacturer: PET Austria GmbH
+    size: 35
+    external_diameter: 49 
+    internal_diameter: 35
+    wall_thickness: 7
+  - name: mortar coupling outlet
+    type: system 23.5 male mortar coupling
+    size: 35
+    connection: Hosetail
